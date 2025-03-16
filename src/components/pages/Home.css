@@ -1,0 +1,167 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Poppins:wght@400;700&display=swap');
+
+.home {
+  padding: 20px;
+  text-align: center;
+  font-family: 'Calibri', sans-serif;
+  color: #333;
+}
+
+.front-line {
+  background-color: #252525;
+  color: #ffffff;
+  padding: 100px ;
+  margin-bottom: 20px;
+}
+
+.front-line h1 {
+  font-size: 2.5rem;
+  width: 80%;
+  margin: 0 auto;
+  animation: fadeInOut 3s infinite;
+}
+
+#changing-word {
+  font-weight: bold;
+  color: #f9ed32; /* Highlight the changing word */
+}
+
+@keyframes fadeInOut {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
+
+.vehicle-photos {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-bottom: 20px;
+  background-color: #373737;
+}
+
+.vehicle-photos img {
+  width: 100%;
+  max-width: 400px;
+  margin: 10px;
+  border-radius: 8px;
+  transition: transform 0.3s ease;
+  background-color: #f9ed32;
+}
+
+.vehicle-photos img:hover {
+  transform: scale(1.05);
+}
+
+.toggle-photos {
+  background-color: #f9ed32;
+  border: none;
+  padding: 10px 20px;
+  margin: 10px;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.product-checkout {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-bottom: 40px;
+}
+
+.product-card {
+  background-color: #ffffff;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+  padding: 20px;
+  margin: 20px;
+  width: 300px;
+  text-align: left;
+}
+
+.product-card h3 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+  color: #252525;
+  font-family: 'Lato', sans-serif;
+}
+
+.product-card p {
+  font-size: 1rem;
+  color: #666666;
+  margin-bottom: 20px;
+}
+
+.product-card button {
+  background-color: #f9ed32;
+  border: none;
+  padding: 10px 20px;
+  margin-top: 10px;
+  color: #252525;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.product-card button:hover {
+  background-color: #fff225;
+}
+
+.ourUsp {
+  border: 2px solid #252525;
+  background-color: #666666;
+  width: 100%;
+  text-align: center;
+  padding: 30px;
+  height: 400px;
+}
+
+.usp-section {
+  margin-top: 40px;
+}
+
+.usp-section h2 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+  color: #252525;
+  font-family: 'Lato', sans-serif;
+}
+
+.usp-section h3 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+  color: #ffffff;
+  font-family: 'Poppins', sans-serif;
+}
+
+.usp-section p {
+  font-size: 1.5rem;
+  color: #ffffff;
+  margin-bottom: 20px;
+}
+
+.pre-book-floating {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+}
+
+.pre-book-floating button {
+  background-color: #f9ed32;
+  border: none;
+  padding: 15px 30px;
+  cursor: pointer;
+  font-size: 1.2rem;
+  color: #252525;
+  font-family: 'Poppins', sans-serif;
+}
+
+@media screen and (max-width: 768px) {
+  .product-checkout {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .product-card {
+    width: 80%;
+  }
+}

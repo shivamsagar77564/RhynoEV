@@ -1,0 +1,78 @@
+/* Import the required fonts */
+@import url('https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Poppins:wght@400;700&display=swap');
+
+/* General styling for the rentals page */
+.rentals {
+  font-family: 'Calibri', sans-serif;
+  color: #EDEDED;
+  background-color: #252525;
+  padding: 20px;
+}
+
+/* Header styling */
+.rentals-header {
+  text-align: center;
+  padding: 20px;
+  background-color: #2C2A2A;
+}
+
+.rentals-header h1 {
+  margin: 0;
+  font-size: 2.5em;
+  color: #FFF225;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Section styling for rentals information */
+.rentals-info {
+  max-width: 800px;
+  margin: 20px auto;
+  padding: 20px;
+  background-color: #373737;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.rentals-info h2 {
+  font-size: 1.8em;
+  margin-bottom: 10px;
+  color: #F9ED32;
+  font-family: 'Lato', sans-serif;
+}
+
+.rentals-info p {
+  font-size: 1.2em;
+  margin: 10px 0;
+  color: #FAFAFA;
+}
+
+/* Button container styling */
+.app-buttons {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+/* Button styling */
+.app-button {
+  display: flex;
+  align-items: center;
+  padding: 10px 20px;
+  margin: 0 10px;
+  font-size: 1.2em;
+  color: #252525;
+  background-color: #FFF225;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  text-decoration: none;
+  font-family: 'Poppins', sans-serif;
+}
+
+.app-button .icon {
+  margin-right: 10px;
+}
+
+.app-button:hover {
+  background-color: #F9ED32;
+}

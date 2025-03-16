@@ -1,0 +1,41 @@
+.product-page {
+  padding: 20px;
+  font-family: 'Lato', sans-serif;
+}
+
+.product-page h1 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+  color: #252525; /* Black */
+}
+
+.product-page img {
+  width: 100%;
+  max-width: 600px;
+  margin-bottom: 20px;
+}
+
+.color-options {
+  margin-bottom: 20px;
+}
+
+.product-details {
+  font-size: 1.2rem;
+  color: #666;
+  margin-bottom: 20px;
+}
+
+.buy-now-button {
+  padding: 10px 20px;
+  font-size: 1.2rem;
+  color: #fff;
+  background-color: #f9ed32; /* Yellow */
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.buy-now-button:hover {
+  background-color: #fff225; /* Lighter Yellow */
+}

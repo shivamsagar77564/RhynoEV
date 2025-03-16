@@ -1,0 +1,74 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Poppins:wght@400;700&display=swap');
+
+.footer {
+  background-color: #2C2A2A;
+  color: #FFFFFF;
+  padding: 20px 0;
+  text-align: center;
+  font-family: 'Lato', sans-serif;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.footer-links {
+  display: flex;
+  flex-direction: column;
+  /* align-items: flex-start; */
+  gap: 10px;
+  flex: 1;
+  text-align: center;
+}
+
+.footer-links a {
+  color: #FFF225;
+  text-decoration: none;
+  font-family: 'Poppins', sans-serif;
+  text-align: center;
+}
+
+.footer-links a:hover {
+  text-decoration: underline;
+}
+
+.footer-social {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.footer-social a {
+  display: inline-block;
+  color: #FFF225;
+  text-decoration: none;
+}
+
+.footer-social a img {
+  width: 24px;
+  height: 24px;
+}
+
+.footer p {
+  
+  margin-top: 20px;
+  font-family: 'Calibri', sans-serif;
+  
+  
+}
+.para{
+  align-items: self-end;
+
+}
+ 
+.footer-social span{
+  margin: 10px;
+  font-family: 'Calibri', sans-serif;
+}

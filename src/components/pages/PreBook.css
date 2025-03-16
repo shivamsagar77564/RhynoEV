@@ -1,0 +1,97 @@
+.prebook-page {
+  padding: 20px;
+  font-family: 'Arial', sans-serif;
+}
+
+.prebook-header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.prebook-header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+  color: #252525; /* Black */
+}
+
+.prebook-header p {
+  font-size: 1.2rem;
+  color: #666;
+}
+
+.prebook-form-section {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.prebook-form {
+  background-color: #f2f2f2; /* Light Gray */
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 5px;
+  font-size: 1rem;
+  color: #373737; /* Dark Gray */
+}
+
+.form-group input,
+.form-group select {
+  width: 100%;
+  padding: 10px;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.payment-section {
+  margin-top: 20px;
+}
+
+.payment-section h2 {
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+  color: #2C2A2A; /* Darker Dark Gray */
+}
+
+.payment-section .form-group {
+  margin-bottom: 15px;
+}
+
+.payment-section .form-group label {
+  display: block;
+  margin-bottom: 5px;
+  font-size: 1rem;
+  color: #414141; /* Another Shade of Dark Gray */
+}
+
+.payment-section .form-group input {
+  width: calc(100% - 20px); /* Adjust for padding */
+  padding: 10px;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+button[type="submit"] {
+  display: inline-block;
+  padding: 10px 20px;
+  font-size: 1.2rem;
+  color: #252525;
+  background-color: #F9ED32; /* Yellow */
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button[type="submit"]:hover {
+  background-color: #FFF225; /* Lighter Yellow */
+}
